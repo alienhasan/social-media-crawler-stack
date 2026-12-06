@@ -1,19 +1,5 @@
 # social-media-crawler-stack
 
-Source-only bootstrap for the **authenticated Facebook / Twitter-X / Instagram
-crawling server** (crawl4ai 0.9.2 + Playwright 1.62.0 + Flask). Clone this on a
-fresh WSL2 / Ubuntu machine, run one script, and you have the same working stack.
-
-The live project is ~2.3 GB (venv 823 MB, browser profiles 1.5 GB, login
-cookies). **None of that is committed** — this repo is the ~180 KB of real
-source, plus `setup.sh`, which regenerates the heavy parts from the network.
-
-| Committed (un-regenerable) | Not committed (rebuilt / deliberately excluded) |
-|---|---|
-| `social-media/*.py` (`login`, `server`, `cleaner`, `browser_stealth`, 3 x `test_cleaner*`), `README.md` | `venv/` (823 MB) → `pip install -r requirements.txt` |
-| `social-media/requirements.txt` (97 pinned pkgs) | `browser_profiles/`, `fb-login/` → recreated by `login.sh` |
-| `SocialMediacrawler-skill/SKILL.md` | `fb_state.json`, `twitter_state.json`, `ig_state.json` → **cookies, you asked for these out** |
-| `setup.sh`, `run.sh`, `login.sh` | — |
 
 ## Install
 
